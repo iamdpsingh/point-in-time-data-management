@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+[project]
+name = "financial-platform-point-in-time"
+version = "0.1.0"
+description = "Financial platform component 72: point-in-time-data-management"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Dhruv Pratap Singh"}]
+dependencies = ['pydantic>=2.12,<3']
+[project.urls]
+Repository = "https://github.com/iamdpsingh/point-in-time-data-management"
+LinkedIn = "https://in.linkedin.com/in/dhruvpratapsingh30"
+Portfolio = "https://iamdpsingh.vercel.app/"
+[project.scripts]
+point-in-time-data-management = "platform_pit.cli:main"
+[dependency-groups]
+dev = ["pytest>=8.3,<10", "pytest-cov>=6,<8", "ruff>=0.11,<1", "pip-audit>=2.9,<3"]
+[tool.hatch.build.targets.wheel]
+packages = ["src/platform_pit"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["E501"]
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106"]
+"scripts/*" = ["S101", "S105", "S106"]
