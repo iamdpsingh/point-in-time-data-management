@@ -1,0 +1,1 @@
+PASS: seven-component workflow: resumed capture → quarantine/quality → exact reconciliation → immutable Parquet/time travel → revision-safe as-of → real failure/recovery webhooks → signed audit lineage; real IAM-to-audit import also passed

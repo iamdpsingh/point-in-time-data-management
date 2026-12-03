@@ -2,7 +2,7 @@
   "component_id": 72,
   "records": 500,
   "workload": "persist 500 revisions and query conservative as-of snapshot",
-  "elapsed_ms": 19.117,
+  "elapsed_ms": 18.411,
   "budget_ms": 5000,
   "passed": true,
   "environment": {

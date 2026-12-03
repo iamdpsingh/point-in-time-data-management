@@ -1,0 +1,8 @@
+{
+  "security-and-access-management": "17b990fcdcd3f5d082af9fc5d88586dfb6857530",
+  "audit-and-governance": "695ffe61bff0de447bff252e752f98ac7eb88184",
+  "system-observability": "11e725dcffe5d86b5d8f385c380b36ef5a77f207",
+  "financial-data-ingestion": "2c51592a7784c9ff689fd8a4353b4d695349e82f",
+  "data-quality-and-reconciliation": "b7fa634950fccb18614cca3699ecc795e8875512",
+  "financial-data-lakehouse": "bf4104fdd3a60545636b3d5a3cd44a4e786463bd"
+}
